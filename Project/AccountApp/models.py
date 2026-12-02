@@ -8,6 +8,8 @@ class User(AbstractUser):
     pass
 class Speciality(models.Model):
     name = models.CharField(max_length=100)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
     class Meta:
             verbose_name = 'Speciality'
             verbose_name_plural = 'Specialities'

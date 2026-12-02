@@ -56,9 +56,9 @@ MIDDLEWARE = [
 ROOT_URLCONF = 'Project.urls'
 
 TEMPLATES = [
-    {
+    {   
+        'DIRS': [BASE_DIR / 'Templates'],
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
